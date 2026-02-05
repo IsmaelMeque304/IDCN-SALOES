@@ -54,8 +54,8 @@ services:
       sh -c "
       mysql -h db -uroot -proot -e 'CREATE DATABASE IF NOT EXISTS portal_saloes;'
       && if [ -f /docker-entrypoint-initdb.d/portal_saloes.sql ]; then
-           TABLE_COUNT=$(mysql -h db -uroot -proot -N -e 'SELECT COUNT(*) FROM information_schema.tables WHERE table_schema=\"portal_saloes\";');
-           if [ \"$TABLE_COUNT\" = \"0\" ]; then
+           TABLE_COUNT=$$(mysql -h db -uroot -proot -N -e 'SELECT COUNT(*) FROM information_schema.tables WHERE table_schema=\"portal_saloes\";');
+           if [ \"$$TABLE_COUNT\" = \"0\" ]; then
              mysql -h db -uroot -proot portal_saloes < /docker-entrypoint-initdb.d/portal_saloes.sql;
            fi;
          fi
