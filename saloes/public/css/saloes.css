@@ -1,0 +1,324 @@
+/* Estilos específicos para a página de listagem de salões */
+
+/* Hero Section */
+.hero-section-sm {
+    padding: 3rem 0;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.hero-section-sm h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #2c3e50;
+}
+
+.hero-section-sm p {
+    font-size: 1.1rem;
+    color: #6c757d;
+    margin-bottom: 2rem;
+}
+
+/* Search Form */
+.search-form {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.search-input-wrapper {
+    position: relative;
+}
+
+.search-input-wrapper input {
+    padding-right: 40px;
+}
+
+.btn-location {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #6c757d;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.btn-location:hover {
+    color: #ff69b4;
+}
+
+/* Filters Sidebar */
+.filters-sidebar {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    height: fit-content;
+    position: sticky;
+    top: 20px;
+}
+
+.filter-section {
+    margin-bottom: 1.5rem;
+}
+
+.filter-section h6 {
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #2c3e50;
+}
+
+.price-range {
+    margin-bottom: 1rem;
+}
+
+.price-inputs {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.price-inputs input {
+    width: 100px;
+}
+
+.service-filters .form-check {
+    margin-bottom: 0.5rem;
+}
+
+.rating-filters .form-check {
+    margin-bottom: 0.5rem;
+}
+
+.rating-filters i {
+    color: #ffc107;
+}
+
+/* Salon Cards */
+.salon-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%;
+}
+
+.salon-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.salon-image-container {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+}
+
+.salon-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.rating-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 0.25rem 0.5rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    color: #ffc107;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #2c3e50;
+}
+
+.salon-location {
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.salon-location i {
+    margin-right: 0.5rem;
+}
+
+.salon-services {
+    margin-bottom: 1rem;
+}
+
+.service-tag {
+    display: inline-block;
+    background: #f8f9fa;
+    padding: 0.25rem 0.5rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    color: #6c757d;
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.salon-price {
+    margin-bottom: 1rem;
+}
+
+.price-label {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.price-value {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #ff69b4;
+    margin-left: 0.5rem;
+}
+
+.btn-details {
+    display: block;
+    width: 100%;
+    padding: 0.75rem;
+    background: #ff69b4;
+    color: white;
+    text-align: center;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.btn-details:hover {
+    background: #e055a1;
+    color: white;
+}
+
+/* Sort Section */
+.sort-section {
+    background: white;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.results-count {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+/* Pagination */
+.pagination-section {
+    margin-top: 2rem;
+}
+
+.pagination .page-link {
+    color: #e6a756 !important;
+    border: none;
+    padding: 0.5rem 1rem;
+    margin: 0 0.25rem;
+    border-radius: 5px;
+}
+
+.pagination .page-item.active .page-link {
+    background: #e6a756 !important;
+    color: white;
+}
+
+/* Mobile Styles */
+@media (max-width: 991.98px) {
+    .filters-sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1050;
+        transform: translateX(-100%);
+        transition: transform 0.3s;
+        overflow-y: auto;
+    }
+
+    .filters-sidebar.show {
+        transform: translateX(0);
+    }
+
+    .filters-header {
+        padding: 1rem;
+        border-bottom: 1px solid #dee2e6;
+    }
+
+    .btn-close-filters {
+        background: none;
+        border: none;
+        font-size: 1.25rem;
+        color: #6c757d;
+    }
+}
+
+/* Loading State */
+.loading {
+    position: relative;
+    min-height: 200px;
+}
+
+.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 40px;
+    height: 40px;
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #ff69b4;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: translate(-50%, -50%) rotate(0deg); }
+    100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+/* Modo Escuro */
+[data-theme="dark"] .filters-sidebar {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .sort-section {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .form-check-label {
+    color: var(--text-color);
+}
+
+[data-theme="dark"] .pagination .page-link {
+    background: var(--card-bg);
+    border-color: var(--border-color);
+    color: var(--text-color);
+}
+
+[data-theme="dark"] .pagination .page-item.active .page-link {
+    background: var(--gradient);
+    color: white;
+}
+
+[data-theme="dark"] .pagination .page-link:hover {
+    background: var(--light-gray);
+    color: var(--primary-color);
+} 
